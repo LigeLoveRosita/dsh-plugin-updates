@@ -1,6 +1,6 @@
 {
   "name": "lizi-dsh-launcher",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "Windows 图形启动器 · 管理 DSH 插件和启动器更新",
   "os": [
     "win32"
