@@ -4,6 +4,22 @@
     {
       "name": "lizi-clean",
       "title": "会话删除",
+      "version": "1.2.6",
+      "kind": "更新",
+      "date": "2026-12-25T13:01:32.401Z",
+      "detail": "发布新版本，暂无详细说明。"
+    },
+    {
+      "name": "lizi-clean",
+      "title": "会话删除",
+      "version": "1.2.5",
+      "kind": "更新",
+      "date": "2026-12-25T12:47:37.532Z",
+      "detail": "会话删除 1.2.5 适配 DSH Desktop 0.3.0 RC 的授权接口和三点菜单，支持自定义目录和多版本日志，保留附件。"
+    },
+    {
+      "name": "lizi-clean",
+      "title": "会话删除",
       "version": "1.2.4",
       "kind": "更新",
       "date": "2026-12-25T12:30:45.475Z",
