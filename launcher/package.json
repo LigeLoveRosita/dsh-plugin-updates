@@ -1,0 +1,23 @@
+{
+  "name": "lizi-dsh-launcher",
+  "version": "1.5.0",
+  "description": "Windows 图形启动器 · 管理 DSH 插件和启动器更新",
+  "os": [
+    "win32"
+  ],
+  "bin": {
+    "lizi-dsh-launcher": "start.cjs"
+  },
+  "files": [
+    "start.cjs",
+    "LiziDSH.exe",
+    "README.md"
+  ],
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LigeLoveRosita/dsh-plugin-updates.git",
+    "directory": "launcher"
+  },
+  "homepage": "https://github.com/LigeLoveRosita/dsh-plugin-updates/tree/main/launcher"
+}

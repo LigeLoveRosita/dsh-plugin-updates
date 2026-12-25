@@ -29,7 +29,7 @@ fs.writeFileSync('updates.json',JSON.stringify({schema:1,entries:rows},null,2)+'
 const clean=s=>String(s).replace(/[<>|\r\n]/g,' ')
 fs.writeFileSync('README.md',[
 '# DSH 插件动态','',
-'[下载 Windows 启动器](https://github.com/LigeLoveRosita/dsh-plugin-updates/releases/latest/download/LiziDSH.exe) · [机器可读更新记录](updates.json)','',
+'[下载 Windows 启动器](https://github.com/LigeLoveRosita/dsh-plugin-updates/releases/latest/download/LiziDSH.exe) · [启动器使用说明](launcher/README.md) · [机器可读更新记录](updates.json)','',
 '启动器右上角可查看新插件和版本说明。点击「更新」或「安装」会直接在本机执行，操作前请保存 DSH 中的工作。','',
 '每小时检查 dsh.lizi.click 和 npm 账号 lige90098 发布的 DSH 插件。日期使用北京时间。可在 notes.json 里按 包名@版本 填写更新说明，也可在发布包的 dsh.releaseNotes 中提供。未提供说明时只记录版本。','',
 '| 日期 | 类型 | 插件 | 版本 | 说明 |','| --- | --- | --- | --- | --- |',
